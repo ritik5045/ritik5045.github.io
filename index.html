@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Ritik Pradip Bhavsar — Mechanical Design Engineer focused on CAD, TBR tyre product development, design automation and robotics.">
+  <meta name="theme-color" content="#0b1017">
+  <title>Ritik Pradip Bhavsar | Mechanical Design Engineer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <style>
+    :root{--bg:#0b1017;--panel:#111a25;--panel2:#151f2b;--line:#263443;--text:#edf3f8;--muted:#9aabba;--accent:#b7f36b;--accent2:#72c9d5;--max:1160px}
+    *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--bg);color:var(--text);font-family:Manrope,Arial,sans-serif;line-height:1.65}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 44px));margin:auto}
+    .topbar{position:sticky;top:0;z-index:20;background:rgba(11,16,23,.88);backdrop-filter:blur(16px);border-bottom:1px solid rgba(255,255,255,.08)}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between;gap:24px}.brand{font-weight:800;letter-spacing:.04em}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:25px;color:var(--muted);font-size:13px}.navlinks a:hover{color:var(--accent)}
+    .menu{display:none;background:none;color:var(--text);border:1px solid var(--line);padding:8px 12px;border-radius:8px}
+    .hero{padding:92px 0 78px;position:relative;overflow:hidden}.hero:after{content:"";position:absolute;width:520px;height:520px;border:1px solid rgba(183,243,107,.13);border-radius:50%;right:-160px;top:-190px;box-shadow:0 0 0 55px rgba(183,243,107,.025),0 0 0 110px rgba(183,243,107,.02);pointer-events:none}
+    .eyebrow,.kicker{font:12px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.16em;color:var(--accent)}
+    h1{font-size:clamp(42px,7vw,82px);line-height:1.04;letter-spacing:-.055em;margin:18px 0 18px;max-width:850px}
+    h1 span{color:var(--accent)}.hero p{max-width:720px;color:#b5c2ce;font-size:17px}
+    .hero-actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:30px}.btn{padding:12px 18px;border-radius:7px;font-weight:800;font-size:13px;border:1px solid var(--line);display:inline-flex;align-items:center;gap:9px}.btn.primary{background:var(--accent);color:#10170b;border-color:var(--accent)}.btn:hover{transform:translateY(-2px)}
+    .hero-meta{display:flex;gap:26px;flex-wrap:wrap;margin-top:46px;color:var(--muted);font:11px "DM Mono",monospace;text-transform:uppercase;letter-spacing:.08em}
+    section{padding:76px 0;border-top:1px solid rgba(255,255,255,.07)}.section-head{display:flex;justify-content:space-between;align-items:end;gap:24px;margin-bottom:32px}
+    h2{font-size:clamp(28px,4vw,42px);line-height:1.1;letter-spacing:-.04em;margin:8px 0 0}.section-intro{color:var(--muted);max-width:500px;font-size:14px}
+    .about-grid{display:grid;grid-template-columns:1.2fr .8fr;gap:26px}.panel{background:var(--panel);border:1px solid var(--line);border-radius:13px;padding:27px}.panel p{color:#b7c4d0;margin:0 0 14px}.stats{display:grid;grid-template-columns:1fr 1fr;gap:12px}.stat{background:var(--panel2);border:1px solid var(--line);padding:18px;border-radius:10px}.stat strong{display:block;font-size:25px;color:var(--accent)}.stat span{font-size:11px;color:var(--muted);text-transform:uppercase;letter-spacing:.08em}
+    .skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:11px;padding:22px}.skill h3{margin:0 0 13px;font-size:15px}.tags{display:flex;gap:8px;flex-wrap:wrap}.tag{font-size:11px;color:#c2ced8;border:1px solid #344353;padding:6px 9px;border-radius:5px}
+    .project-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:var(--panel);border:1px solid var(--line);border-radius:13px;overflow:hidden}.project img{width:100%;height:270px;object-fit:cover;background:#e8e8e8;display:block}.project .body{padding:22px}.project .num{font:11px "DM Mono",monospace;color:var(--accent)}.project h3{font-size:20px;margin:8px 0}.project p{font-size:13px;color:var(--muted);margin:0}.project .chips{display:flex;flex-wrap:wrap;gap:7px;margin-top:16px}.chip{font:10px "DM Mono",monospace;color:var(--accent2);border:1px solid #31505a;border-radius:4px;padding:5px 7px}
+    .gallery{display:grid;grid-template-columns:repeat(12,1fr);gap:12px}.gallery figure{margin:0;background:var(--panel);border:1px solid var(--line);border-radius:10px;overflow:hidden}.gallery figure:nth-child(1),.gallery figure:nth-child(3){grid-column:span 7}.gallery figure:nth-child(2),.gallery figure:nth-child(4){grid-column:span 5}.gallery figure:nth-child(n+5){grid-column:span 4}.gallery img{width:100%;height:270px;object-fit:contain;background:#f2f2f2;display:block}.gallery figcaption{padding:11px 14px;color:var(--muted);font-size:11px}
+    .experience{display:grid;grid-template-columns:220px 1fr;gap:28px}.date{font:12px "DM Mono",monospace;color:var(--accent)}.experience h3{margin:0;font-size:22px}.experience .sub{color:var(--muted);font-size:13px;margin:3px 0 14px}.experience ul{padding-left:18px;color:#bac6d0;font-size:13px}.experience li{margin:7px 0}
+    .edu-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.edu{padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:10px}.edu h3{font-size:16px;margin:0 0 7px}.edu p{font-size:13px;color:var(--muted);margin:0}
+    .contact{display:flex;justify-content:space-between;align-items:center;gap:24px;background:var(--accent);color:#10170b;border-radius:15px;padding:34px}.contact h2{max-width:600px}.contact p{font-size:13px;max-width:550px}.contact .btn{background:#10170b;color:#fff;border-color:#10170b;white-space:nowrap}
+    footer{padding:28px 0;color:#738392;font:11px "DM Mono",monospace;display:flex;justify-content:space-between;gap:20px}
+    @media(max-width:800px){.navlinks{display:none;position:absolute;top:72px;left:0;right:0;background:#0b1017;padding:20px 24px;border-bottom:1px solid var(--line);flex-direction:column}.navlinks.open{display:flex}.menu{display:block}.about-grid,.experience{grid-template-columns:1fr}.skill-grid{grid-template-columns:1fr 1fr}.project-grid{grid-template-columns:1fr}.gallery figure:nth-child(n){grid-column:span 6}.contact{align-items:flex-start;flex-direction:column}}
+    @media(max-width:520px){.wrap{width:min(100% - 30px,var(--max))}.hero{padding:68px 0 55px}.skill-grid,.edu-grid{grid-template-columns:1fr}.gallery figure:nth-child(n){grid-column:span 12}.gallery img{height:230px}.project img{height:220px}.hero-meta{gap:12px}.section-head{display:block}.section-intro{margin-top:14px}footer{flex-direction:column}}
+  </style>
+</head>
+<body>
+<header class="topbar"><div class="wrap"><nav>
+  <a class="brand" href="#home">RITIK<span>.</span></a>
+  <div class="navlinks" id="navlinks"><a href="#about">Profile</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#education">Education</a><a href="#contact">Contact</a></div>
+  <button class="menu" id="menu" aria-label="Toggle navigation">Menu</button>
+</nav></div></header>
+<main id="home">
+  <div class="wrap hero">
+    <div class="eyebrow">Mechanical Design · Product Development · Automation</div>
+    <h1>Ritik Pradip<br><span>Bhavsar.</span></h1>
+    <p>Executive Design Engineer focused on CAD and 3D modelling, TBR tyre design and development, product engineering, and practical automation. I turn engineering requirements into manufacturable design solutions.</p>
+    <div class="hero-actions"><a class="btn primary" href="#projects">Explore my work ↘</a><a class="btn" href="mailto:ritikbhavsar123@gmail.com">Contact me ↗</a><a class="btn" href="https://www.linkedin.com/in/ritik-bhavsar-489105158" target="_blank" rel="noreferrer">LinkedIn ↗</a></div>
+    <div class="hero-meta"><span>Based in Indore, India</span><span>CAD & 3D Modelling</span><span>Tyre Product Development</span></div>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">01 / Profile</div><h2>Engineering with a<br>design-to-manufacturing mindset.</h2></div><p class="section-intro">A practical engineering profile combining mechanical design experience with a foundation in robotics and automation.</p></div>
+    <div class="about-grid">
+      <div class="panel"><p>I am a Executive Design Engineer with approximately 1.5 years of industrial experience in the tyre manufacturing industry at Ralson Tyres Ltd.</p><p>I hold a Bachelor of Engineering in Robotics & Automation Engineering. My industrial work includes 2D tyre layout design, 3D modelling, engineering drawings, design modifications, design reviews, weight calculations and product-development support for TBR tyres.</p><p>My interests include mechanical product design, automotive engineering, design automation, robotics, simulation and advanced manufacturing. I value designs that balance innovation, engineering principles and manufacturing feasibility.</p></div>
+      <div class="stats"><div class="stat"><strong>1.5 yrs</strong><span>Industrial experience*</span></div><div class="stat"><strong>CAD</strong><span>2D & 3D design</span></div><div class="stat"><strong>TBR</strong><span>Tyre engineering</span></div><div class="stat"><strong>BE</strong><span>Robotics & Automation</span></div></div>
+    </div>
+    <p style="font-size:10px;color:var(--muted);margin:10px 2px">*Experience duration is based on the profile information supplied and should be updated as your tenure changes.</p>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">02 / Capabilities</div><h2>Technical toolkit.</h2></div><p class="section-intro">Tools and engineering areas used across design, development and automation work.</p></div>
+    <div class="skill-grid">
+      <div class="skill"><h3>CAD & Mechanical Design</h3><div class="tags"><span class="tag">Siemens NX</span><span class="tag">AutoCAD</span><span class="tag">ZW-CAD</span><span class="tag">SolidWorks</span><span class="tag">2D Drafting</span><span class="tag">3D Modelling</span><span class="tag">Assemblies</span><span class="tag">Engineering Drawings</span></div></div>
+      <div class="skill"><h3>Product Development</h3><div class="tags"><span class="tag">TBR Tyre Design</span><span class="tag">Tyre Layouts</span><span class="tag">NPD</span><span class="tag">Design Modification</span><span class="tag">Prototype Support</span><span class="tag">Design Reviews</span><span class="tag">Manufacturing Support</span></div></div>
+      <div class="skill"><h3>Engineering Methods</h3><div class="tags"><span class="tag">GD&T Fundamentals</span><span class="tag">PLM Concepts</span><span class="tag">DMU Fundamentals</span><span class="tag">Manufacturing Processes</span><span class="tag">Documentation</span><span class="tag">Design Validation Fundamentals</span></div></div>
+      <div class="skill"><h3>Robotics & Automation</h3><div class="tags"><span class="tag">Robot Kinematics</span><span class="tag">Robot Dynamics</span><span class="tag">ROS</span><span class="tag">Webots</span><span class="tag">Industrial Automation</span><span class="tag">Robot Programming</span></div></div>
+      <div class="skill"><h3>Programming</h3><div class="tags"><span class="tag">Python · Intermediate</span><span class="tag">C++ · Basic</span><span class="tag">MATLAB</span><span class="tag">Linux Fundamentals</span></div></div>
+      <div class="skill"><h3>Simulation — Developing</h3><div class="tags"><span class="tag">FEA Fundamentals</span><span class="tag">MSC Marc / Mentat — Learning</span><span class="tag">Simulation Workflow</span></div><p style="font-size:11px;color:var(--muted);margin-top:13px">Currently learning finite element analysis workflows using MSC Marc / Mentat.</p></div>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">03 / Selected work</div><h2>Industrial projects &<br>engineering initiatives.</h2></div><p class="section-intro">Selected work from tyre design and development, CAD automation and academic engineering projects. The tyre renders in this portfolio are personal study/practice work, not official Ralson Tyres deliverables. Proprietary company details are intentionally excluded.</p></div>
+    <div class="project-grid">
+      <article class="project"><img src="assets/tbr-tire-render-01.webp" alt="3D CAD render of a TBR tyre with tread pattern"><div class="body"><div class="num">PROJECT 01 / INDUSTRIAL</div><h3>TBR Tyre Design & Product Development</h3><p>Contributed to tyre layout and product-development activities, including tread-pattern proposals, 2D layout work, 3D modelling, design reviews, prototype support and weight calculations. The attached renders are personal study/practice models created to demonstrate tread-pattern concepts and 3D tyre modelling; they are not official Ralson Tyres deliverables.</p><div class="chips"><span class="chip">TBR Tyres</span><span class="chip">Siemens NX</span><span class="chip">ZW-CAD</span><span class="chip">NPD Support</span></div></div></article>
+      <article class="project"><img src="assets/tread-pattern-detail-01.webp" alt="Close-up of a detailed tread pattern CAD model"><div class="body"><div class="num">PROJECT 02 / DESIGN AUTOMATION</div><h3>Automatic Cavity Generation using Python</h3><p>Developed a Python-based workflow for automatic cavity generation to reduce repetitive manual design effort. Add the exact input parameters, CAD interface, validation method and time-saving results when these can be shared.</p><div class="chips"><span class="chip">Python</span><span class="chip">CAD Automation</span><span class="chip">Cavity Generation</span></div></div></article>
+      <article class="project"><img src="assets/tbr-tire-render-02.webp" alt="Second three-dimensional TBR tyre design render"><div class="body"><div class="num">PROJECT 03 / ALGORITHMIC DESIGN</div><h3>Automatic Pattern Generation using LoRA Algorithm</h3><p>Worked on an automatic pattern-generation approach using a LoRA-based algorithm, exploring algorithm-assisted generation of tread-pattern concepts. The portfolio can be strengthened with workflow diagrams and selected output comparisons.</p><div class="chips"><span class="chip">LoRA Algorithm</span><span class="chip">Pattern Generation</span><span class="chip">Design Exploration</span></div></div></article>
+      <article class="project"><img src="assets/tread-pattern-detail-02.webp" alt="Close-up of a directional tread block pattern"><div class="body"><div class="num">PROJECT 04 / ENGINEERING STUDY</div><h3>Stock Preparation Machine Efficiency Study</h3><p>Studied stock-preparation machinery and its operating processes, with a focus on understanding machine operation and identifying potential opportunities for efficiency improvement.</p><div class="chips"><span class="chip">Manufacturing</span><span class="chip">Process Study</span><span class="chip">Efficiency</span></div></div></article>
+      <article class="project"><div class="body"><div class="num">PROJECT 05 / ACADEMIC</div><h3>Mobile Robot Concept for Landmine Detection</h3><p>Designed a conceptual mobile robotic system and explored navigation and obstacle-avoidance behaviour through simulation.</p><div class="chips"><span class="chip">Robotics</span><span class="chip">Webots</span><span class="chip">Simulation</span></div></div></article>
+      <article class="project"><div class="body"><div class="num">PROJECT 06 / ACADEMIC</div><h3>Patient Parameter Monitoring System</h3><p>Developed a sensor-based monitoring concept to track patient parameters and provide alerts to medical professionals in critical situations.</p><div class="chips"><span class="chip">Sensors</span><span class="chip">IoT Concept</span><span class="chip">Monitoring</span></div></div></article>
+    </div>
+  </div></section>
+
+  <section id="gallery"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">04 / Design gallery</div><h2>Selected CAD visuals.</h2></div><p class="section-intro">A visual sample of tread-pattern proposals, tyre modelling and design views supplied for this portfolio.</p></div>
+    <div class="gallery">
+      <figure><img src="assets/tbr-tire-render-01.webp" alt="TBR tyre 3D CAD render"><figcaption>3D tyre model — perspective view</figcaption></figure>
+      <figure><img src="assets/tread-pattern-detail-01.webp" alt="Tread pattern close-up"><figcaption>Tread block detail — pattern proposal</figcaption></figure>
+      <figure><img src="assets/tbr-tire-render-02.webp" alt="TBR tyre render"><figcaption>3D tyre model — alternate view</figcaption></figure>
+      <figure><img src="assets/tread-pattern-detail-02.webp" alt="Directional tread pattern detail"><figcaption>Directional tread pattern detail</figcaption></figure>
+      <figure><img src="assets/tbr-tire-side-view.webp" alt="Tyre side view CAD"><figcaption>Tyre side / profile view</figcaption></figure>
+      <figure><img src="assets/tbr-tire-front-view.webp" alt="Tyre front view CAD"><figcaption>Tyre front view</figcaption></figure>
+      <figure><img src="assets/tread-layout-view.webp" alt="Tread layout view"><figcaption>Tread layout / design view</figcaption></figure>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">05 / Experience</div><h2>Professional experience.</h2></div></div>
+    <div class="experience"><div class="date">JUNE 2025 — PRESENT</div><div><h3>Ralson Tyres Ltd.</h3><div class="sub">Design Engineer · Design & Development · Tyre Manufacturing</div><ul><li>Prepare 2D tyre layouts using ZW-CAD and perform 3D modelling and design modifications using Siemens NX.</li><li>Support TBR tyre design and development activities, including tread-pattern proposals and product-development reviews.</li><li>Prepare engineering drawings and technical documentation.</li><li>Participate in layout inspections, weight calculations, design reviews and prototype-development support.</li><li>Coordinate with manufacturing and R&D teams and gain exposure to Mixing, Stock Preparation, TBM, Curing and FGS operations.</li></ul></div></div>
+  </div></section>
+
+  <section id="education"><div class="wrap">
+    <div class="section-head"><div><div class="kicker">06 / Education & credentials</div><h2>Academic foundation.</h2></div></div>
+    <div class="edu-grid">
+      <div class="edu"><h3>Bachelor of Engineering — Robotics & Automation</h3><p>K.K. Wagh Institute of Engineering Education and Research, Nashik<br>Savitribai Phule Pune University · 2025<br>CGPA: 7.34</p></div>
+      <div class="edu"><h3>Workshops & Certifications</h3><p>ROS Workshop — Cognifront · PLC Workshop · Remote Control Making Workshop · AI for India 2.0 — GUVI · Python Certification — GUVI · Introduction to IoT — Telecom Sector Skill Council · Introduction to RPA — GUVI</p></div>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap">
+    <div class="contact"><div><div class="kicker" style="color:#344b1b">07 / Contact</div><h2>Let’s build practical engineering solutions.</h2><p>Open to opportunities in mechanical design, automotive product development, CAD engineering, robotics and industrial automation.</p><p><strong>Indore, Madhya Pradesh, India</strong><br>ritikbhavsar123@gmail.com · +91 9325495458</p></div><a class="btn" href="mailto:ritikbhavsar123@gmail.com">Email me ↗</a></div>
+  </div></section>
+</main>
+<footer class="wrap"><span>© <span id="year"></span> RITIK PRADIP BHAVSAR</span><span>EXECUTIVE DESIGN ENGINEER · PRODUCT DEVELOPMENT · AUTOMATION</span></footer>
+<script>
+  document.getElementById('year').textContent = new Date().getFullYear();
+  document.getElementById('menu').addEventListener('click',()=>document.getElementById('navlinks').classList.toggle('open'));
+  document.querySelectorAll('.navlinks a').forEach(a=>a.addEventListener('click',()=>document.getElementById('navlinks').classList.remove('open')));
+</script>
+</body>
+</html>
